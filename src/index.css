@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@theme {
+  --color-midnight-navy: #00105B;
+  --color-cobalt-blue: #005A9C;
+  --color-soft-lavender: #C9B5E0;
+  --color-warm-cream: #FCF9EC;
+
+  --color-primary: #00105B;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #DEE0FF;
+  --color-on-primary-container: #00105B;
+
+  --color-secondary: #005A9C;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #D2E4FF;
+  --color-on-secondary-container: #001C37;
+
+  --color-tertiary: #C9B5E0;
+  --color-on-tertiary: #231436;
+  --color-tertiary-container: #EDDCFF;
+  --color-on-tertiary-container: #231436;
+
+  --color-surface: #FCF9EC;
+  --color-on-surface: #00105B;
+  --color-surface-container-low: #F4F1E4;
+  --color-surface-container: #ECE9DC;
+  --color-surface-container-high: #E5E3D6;
+  --color-surface-card: #FEFCF6;
+  --color-on-surface-variant: #48473E;
+
+  --color-outline: #79776D;
+  --color-outline-variant: #C9C7BB;
+
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-success: #146C2E;
+  --color-on-success: #FFFFFF;
+  --color-warning: #8C5000;
+  --color-on-warning: #FFFFFF;
+
+  --font-display: "Playfair", Georgia, serif;
+  --font-headline: "Playfair", Georgia, serif;
+  --font-title: "Red Hat Text", system-ui, sans-serif;
+  --font-body: "Red Hat Text", system-ui, sans-serif;
+  --font-label: "Red Hat Text", system-ui, sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  --spacing-page-margin: 24px;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Custom subtle scrollbars matching the Stitch wireframe rails */
+.folio-scroll-y::-webkit-scrollbar {
+  width: 8px;
+}
+.folio-scroll-y::-webkit-scrollbar-track {
+  background: #ECE9DC;
+  border-radius: 9999px;
+}
+.folio-scroll-y::-webkit-scrollbar-thumb {
+  background: #005A9C;
+  border-radius: 9999px;
+}
+.folio-scroll-y {
+  scrollbar-width: thin;
+  scrollbar-color: #005A9C #ECE9DC;
+}
+
+.folio-scroll-x::-webkit-scrollbar {
+  height: 8px;
+}
+.folio-scroll-x::-webkit-scrollbar-track {
+  background: #ECE9DC;
+  border-radius: 9999px;
+}
+.folio-scroll-x::-webkit-scrollbar-thumb {
+  background: #005A9C;
+  border-radius: 9999px;
+}
+.folio-scroll-x {
+  scrollbar-width: thin;
+  scrollbar-color: #005A9C #ECE9DC;
+}
+
+.folio-left-scroll {
+  direction: rtl;
+}
+.folio-left-scroll > * {
+  direction: ltr;
+}
+
+dialog::backdrop {
+  background: rgba(0, 16, 91, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+}

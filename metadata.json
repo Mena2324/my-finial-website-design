@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Folio",
+  "description": "Portfolio & Engineering Diary showcasing university projects, personal builds, competitions, and personal experiences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
