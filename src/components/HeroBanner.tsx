@@ -81,15 +81,23 @@ export function HeroBanner({ totalEntries }: HeroBannerProps) {
           </div>
 
           <div className="pt-4 border-t border-outline-variant flex flex-wrap items-center justify-between gap-3">
-            <div className="flex flex-col">
+            <div className="flex flex-col gap-0.5">
               <span className="font-label text-[12px] leading-[16px] tracking-[0.25px] font-medium text-on-surface-variant">
                 Contact
               </span>
               <a
-                href="mailto:alex.maker@uni-engineering.edu"
+                href="mailto:menazaki012@gmail.com"
                 className="font-label text-[14px] leading-[20px] tracking-[0.1px] font-semibold text-secondary hover:underline"
               >
-                alex.maker@uni-engineering.edu
+                menazaki012@gmail.com
+              </a>
+              <a
+                href="https://wa.me/60102610579"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-label text-[14px] leading-[20px] tracking-[0.1px] font-semibold text-secondary hover:underline tabular-nums"
+              >
+                WhatsApp: +60102610579
               </a>
             </div>
             <div className="flex items-center gap-2">
