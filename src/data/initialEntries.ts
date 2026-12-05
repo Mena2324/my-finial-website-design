@@ -1,25 +1,25 @@
 import { EntryState, FolioEntry, SectionId } from '../types/folio';
 
 export const HERO_PORTRAIT_URL =
-  'https://lh3.googleusercontent.com/aida/ALJJyrDeJ8HaFE2JsTSo7ttHL1sLchEO6P-8dQUXWeWmiK7Q8DbLFxPtv8N4GbS0bPtrbjZ4B6K7zKYZIZrMH7Jbb2tgAZn4ZZYErK8GaJMFhxUXr0HoT3j2uZ6WQ6bX8a4Yg9DYafAlzgFQdLbtPTxrNDGPmZ9qG_zSORAqbwZAkhZVgHOAehyYMgnXR4QbMvMuZCnWIZnX0k72GLi8Z6u8JhrLxbWP-thD7TvTQVy7c68A-zJvN03smHjfk7602R0';
+  '/src/assets/images/hero_maker_portrait_1796479998588.jpg';
 
 export const DEFAULT_POSTER_URL =
-  'https://lh3.googleusercontent.com/aida/ALJJyrB_Flj63JLRiBUwsXpqJ67d2CwVVEeU2xJ16Vx3vshGP8vpqegpEkxWgCMtYaasWqQWMJ2NMel0CVa2E4wqd4dtTGItKn0UsuTIWNF0lyX_Aj5F9eDdHwFHKV6sSWoSvJ_8fIvy-DzTkoOT5jw_YkdRbOMjIYqDvl7QiZ5tPtjrb4mZMibe65zGj6H2rlw_Y2NAtCrkpkDT8s_IOG_wrZM4n3fDFA2dmC06nkW_B12N9BMminFYlRjXoX1xQJ2T';
+  '/src/assets/images/uni_autonomous_rover_1796479997957.jpg';
 
 const UNI_FPGA_URL =
-  'https://lh3.googleusercontent.com/aida/ALJJyrA3snJgNLAlDijhUvZ6Y4iCyXHu-w6EMi8J57-fbEDCveU9Aj6kUXyiUpByAepoz31g_w8KJl872iA_-vnZdo9jYsWgaH9EEfjQ0Y5_jOa-gxAkeuUCULmhGrP8V2NVQu2Fdbkgn5UTfS3OmZMp8tK_muUZmHXP7dkoaY1jpi2MpYJV46-tS5nqpCKT6cLhIgvioTR-5QNqQzdI6ZoqWDaLYfPs6hneXMCJR-H0xKx3UWjAEKeiUZ2S';
+  '/src/assets/images/personal_electronics_desk_1796479999400.jpg';
 
 const PERSONAL_CLI_URL =
-  'https://lh3.googleusercontent.com/aida/ALJJyrAZL7OlZYwiXjbUR2BstoKSdFYg1o3ZG3eT23k3A5fcTNa4QN4L0YpnT5nDX4WjVukZvZKOVflQeHIIoFNRzPuQ-G-juWD4xtLG_Om0g09dLw_RIp0bdagae3s8FFbK7DAmjfN7svQKh2cNPMtnvvhkWTYqkzBGd3gpSbZDidoNRCTIt3KJdCUzHd36aO37hmO_tv-3xwQ8ZLKRnHTq9NP1p43q9MM58xQl2qAWpc_mBOz9DDataryBAM9wdA';
+  '/src/assets/images/personal_electronics_desk_1796479999400.jpg';
 
 const COMP_CERT_URL =
-  'https://lh3.googleusercontent.com/aida/ALJJyrCk9LP9eSLfcfvluviuBUimaWCQ_jVDZQ6wqWN9DnPr_yVShygr19K0QKnWcnyZ9gTeEeEHqcLf-TxMFdmVqrlvxx-YMcePDMeV8MHs0oiJcWXXGL29wr8IShD8N1SaIKZl9_LX-pqztaQh6gg1277xtYt1DslNuqoCIHtp6biEqgGqXQ1HTH7ldB9WhDc7fiLrpGcF7OWq_of-ZvQ1C83o_ZUAnMNqpsg2WO8uUA80hvLK1gr8a_SuWDAYBA';
+  '/src/assets/images/comp_robotics_cert_1796479999680.jpg';
 
 const EXP_MOTO_URL =
-  'https://lh3.googleusercontent.com/aida/ALJJyrBp7PQ-B00QAMGkdsjtF3jY6qllhl3E_fQbzbEBymfOxQh-GXZsoqrK3yHv76I3p7H8sqN-r4ilBFo562jDN2sSjKYi6nAQI5XWSLuUFlv9BNZABny2zTjLqVyGNgfwn35a5gRU2mcA_QoYqKZ3Bw8UHfQIV2NzKfGpJKRwB3YhAE5I0_lx9ryk9Jd9fRganFoUTFFfclNGPtODpAEtbeY0_fnm21_-DzwHdw3853V4CTpaF6N5q9saTFMC8w';
+  '/src/assets/images/exp_motorbike_trip_1796480000409.jpg';
 
 const EXP_ARCHERY_URL =
-  'https://lh3.googleusercontent.com/aida/ALJJyrCdAZuKIO8nfjh6rjDxeySvDW0ij0rcgFlCXudhVtHZdfsdcXoPqq3yh8WIU_NQT8dx0jOG8ZWtnba6uJJdG8ZvhfweHFVeOvWhKMxJ4VG1LCJN1UCXactaNRJnn1uReS8bg3NR3t5ARBScAu3gOsa_sCGgbgwmqsxGx7-Hl1HR0FpYQpd5DmnA5JZDcDxg0BT9_0xIQ1kuPW-06byGaHESUs7T7T172YeGDOVvsH7COuaVzoix-yE-whni';
+  '/src/assets/images/exp_archery_range_1796480001047.jpg';
 
 export const SECTION_LABELS: Record<SectionId, string> = {
   uni: 'Uni Project',

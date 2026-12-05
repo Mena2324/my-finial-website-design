@@ -26,7 +26,17 @@ export default function App() {
       if (saved) {
         const parsed = JSON.parse(saved);
         if (Array.isArray(parsed) && parsed.length > 0) {
-          return parsed;
+          return parsed.map((item: FolioEntry) => {
+            if (typeof item.poster === 'string' && item.poster.includes('lh3.googleusercontent.com/aida/')) {
+              const match = INITIAL_ENTRIES.find((init) => init.id === item.id);
+              const fallbackBySection = INITIAL_ENTRIES.find((init) => init.section === item.section);
+              return {
+                ...item,
+                poster: match?.poster ?? fallbackBySection?.poster ?? INITIAL_ENTRIES[0].poster,
+              };
+            }
+            return item;
+          });
         }
       }
     } catch {
